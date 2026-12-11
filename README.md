@@ -4,6 +4,9 @@ O sistema permite selecionar uma estação, identificar um equipamento e escolhe
 
 A aplicação possui duas interfaces: **terminal (Console)** e **Telegram**.
 
+## Demonstração 
+![Demonstração do Bot de Chamados](assets/apresentacao-do-bot-chamados.png)
+
 ## Funcionalidades
 
 - Listagem e seleção de estações.
